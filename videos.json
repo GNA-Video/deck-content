@@ -6,6 +6,17 @@
   },
   "videos": [
     {
+      "id": "deck-001",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/reel/29979787744972205/",
+      "thumbnail": "https://gna.org.gh/web/wp-content/uploads/2026/12/Ghana-President-Mahama-addresses-Barbados-Parliament.jpg",
+      "title": "President Mahama addresses joint sitting of the Parliament of Barbados",
+      "date": "November 30, 2026",
+      "aspectRatio": "9:16",
+      "status": "published",
+      "sortOrder": 1
+    },
+    {
       "id": "deck-002",
       "platform": "facebook",
       "url": "https://www.facebook.com/reel/1868724307598094/",
